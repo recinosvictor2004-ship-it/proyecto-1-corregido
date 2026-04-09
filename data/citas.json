@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "id_cliente": 2,
+    "id_instructor": 2,
+    "id_vehiculo": 1,
+    "fecha": "2026-04-10",
+    "hora": "16:30",
+    "duracion": 60,
+    "asistencia": null,
+    "observaciones": ""
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nombre": "test",
+    "documento": "123",
+    "tipo_vehiculo": "carro"
+  },
+  {
+    "id": 2,
+    "nombre": "victor",
+    "documento": "3244456",
+    "tipo_vehiculo": "carro"
+  }
+]
