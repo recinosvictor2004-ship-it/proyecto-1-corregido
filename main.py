@@ -2,6 +2,7 @@ from clientes import registrar_cliente, listar_clientes
 from instructores import registrar_instructor, listar_instructores
 from vehiculos import registrar_vehiculo, listar_vehiculos
 from citas import programar_cita, listar_citas, registrar_asistencia, historial_por_cliente
+from evaluacion import registrar_evaluacion, consultar_por_estudiante, promedio_general
 
 
 def main_menu():
@@ -17,6 +18,9 @@ def main_menu():
         print("8. Consultar citas")
         print("9. Registrar asistencia")
         print("10. Historial de cliente")
+        print("11. Registrar evaluación")
+        print("12. Consultar por estudiante")
+        print("13. Promedio general")
         print("0. Salir")
 
         op = input("Opción: ").strip()
@@ -41,6 +45,12 @@ def main_menu():
             registrar_asistencia()
         elif op == "10":
             historial_por_cliente()
+        elif op == "11":
+            registrar_evaluacion()
+        elif op == "12":
+            consultar_por_estudiante()
+        elif op == "13":
+            promedio_general()
         elif op == "0":
             print("Saliendo...")
             break
