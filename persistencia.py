@@ -8,6 +8,7 @@ CLIENTES_FILE = os.path.join(DATA_DIR, "clientes.json")
 INSTRUCTORES_FILE = os.path.join(DATA_DIR, "instructores.json")
 VEHICULOS_FILE = os.path.join(DATA_DIR, "vehiculos.json")
 CITAS_FILE = os.path.join(DATA_DIR, "citas.json")
+EVALUACIONES_FILE = os.path.join(DATA_DIR, "evaluaciones.json")
 
 
 def asegurar_data_dir():

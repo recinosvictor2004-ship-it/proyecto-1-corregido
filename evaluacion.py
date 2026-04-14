@@ -1,20 +1,19 @@
 import json
 import os
-
-EVAL_FILE = "evaluaciones.json"
+from persistencia import load_data, save_data, EVALUACIONES_FILE, get_next_id
 
 
 def cargar_evaluaciones():
-    if not os.path.exists(EVAL_FILE):
-        with open(EVAL_FILE, "w", encoding="utf-8") as f:
+    if not os.path.exists(EVALUACIONES_FILE):
+        with open(EVALUACIONES_FILE, "w", encoding="utf-8") as f:
             json.dump([], f, indent=2, ensure_ascii=False)
 
-    with open(EVAL_FILE, "r", encoding="utf-8") as f:
+    with open(EVALUACIONES_FILE, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
 def guardar_evaluaciones(data):
-    with open(EVAL_FILE, "w", encoding="utf-8") as f:
+    with open(EVALUACIONES_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
 
